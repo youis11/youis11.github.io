@@ -1,181 +1,315 @@
 <!DOCTYPE html>
 <html lang="en">
 
-    <head>
-        <title>U'S Projects</title>
-        <meta charset="utf-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1"> 
-        <link rel="icon" type="image/png" href="images/logo.png">       
-        <link rel="stylesheet" href="css/projects.css">
-    </head>
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Projects — Lluís Moreu Farran</title>
+    <meta name="description" content="Full archive of games, production roles, C++/Unity projects, and game jams by Lluís Moreu Farran.">
+    <link rel="icon" type="image/png" href="images/logo.png">
+    <link rel="stylesheet" href="css/projects.css">
+</head>
 
-    <body>
-        <div class="deconstructed">
+<canvas id="starfield" aria-hidden="true"></canvas>
+
+<body>
+    <!-- Matching Sticky Header -->
+    <header class="site-header">
+        <a href="index.html#section01" class="logo-link" aria-label="Home">
+            <img src="images/logo.png" class="logo" alt="Lluís Moreu Logo" width="56">
+        </a>
+        <nav aria-label="Primary navigation">
+            <ul>
+                <li><a href="index.html#section01">Why</a></li>
+                <li><a href="index.html#section02">Who</a></li>
+                <li><a href="index.html#section03">What</a></li>
+                <li><a href="LLUIS_MOREU.pdf" target="_blank" rel="noopener noreferrer" class="nav-cta">CV</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main class="projects-main">
+        <!-- Deconstructed Title -->
+        <div class="deconstructed" aria-label="Projects">
             PROJECTS
-            <div>PROJECTS</div>
-            <div>PROJECTS</div>
-            <div>PROJECTS</div>
-            <div>PROJECTS</div>
+            <div aria-hidden="true">PROJECTS</div>
+            <div aria-hidden="true">PROJECTS</div>
+            <div aria-hidden="true">PROJECTS</div>
+            <div aria-hidden="true">PROJECTS</div>
         </div>
 
-        <!-- <div class="circle" id="circle01"></div>
-        <div class="circle" id="circle02"></div>
-        <div class="circle" id="circle03"></div>
-        <div class="circle" id="circle04"></div>
-        <div class="circle" id="circle05"></div>
-        <div class="circle" id="circle06"></div>
-        <div class="circle" id="circle07"></div>
-        <div class="circle" id="circle08"></div>
-        <div class="circle" id="circle09">
-          <img src="signature_pandadoc.png" class="img" style="z-index: 100;">
-        </div> -->
-
-        <header>
-        </br></br></br>
-          <ul>
-              <li><a href="index.html#section01">Why</a></li>
-              <li><a href="index.html#section02">Who</a></li>
-              <li><a href="index.html#section03">What</a></li>
-          </ul>
-        </header>
-        
-        <!-- http://listmoz.com/#ZpFZ6bRlVVZf0vT1b -->
-        
-        <div class="waterfall">
-          <a class="item" href="projects/DungeonTour.html">
-              <p>DUNGEON TOUR</p>
-              <h2></br></br>PRODUCER</h2>
-              <img src="/images/projects/DungeonTour.jpg"/>
-          </a>
-
-          <a class="item" href="projects/TAM.html">
-              <p>THE ANCIENT </br> MARINER</p>
-              <h2></br></br></br></br>PRODUCER</h2>
-              <img src="/images/projects/TAM.jpg"/>
-          </a>
-
-          <a class="item" href="projects/Lunarpunk.html">
-              <p>LUNARPUNK</p>
-              <h2></br></br>PRODUCER</h2>
-              <img src="/images/projects/Lunarpunk.gif"/>
-          </a>
-
-          <a class="item" href="projects/TheWitcher_ABardsTale.html">
-              <p>THE WITCHER: </br>A BARD'S TALE</p>
-              <h2></br></br></br></br>PRODUCER</h2>
-              <img src="/images/projects/theWitcher2.gif"/>
-          </a>
-            
-          <a class="item" href="projects/FinalFantasy_MysteryWorld.html"> <!-- update -->
-              <p>FINAL FANTASY: </br>MYSTERY WORLD</p>
-            <h2></br></br></br></br></br></br>PRODUCER</h2>
-            <img src="/images/projects/ffmw_cutscene.gif"/>
-          </a>
-          
-          <a class="item" href="projects/WeepEngine.html">
-            <p>WEEP ENGINE</p>
-            <h2></br></br>C++ PROGRAMMER</h2>
-            <img src="/images/projects/weepengine.gif"/>
-          </a>
-
-          <a class="item" href="projects/Fire_Ice.html">
-            <p>FIRE & ICE</p>
-            <h2></br></br>C++ PROGRAMMER</h2>
-            <img src="images/projects/fireice.gif"/>
-          </a>
-          
-          <a class="item" href="projects/Indiana.html">
-            <p>INDIANA</p>
-            <h2></br></br>UNITY PROGRAMMER</h2>
-            <img src="images/projects/Indiana.gif"/>
-          </a>
-          
-          <a class="item" href="projects/GeometryHell.html"> <!-- update -->
-            <p>GEOMETRY </br>HELL</p>
-            <h2></br></br></br></br>UNITY PROGRAMMER</h2>
-            <h5></br></br></br></br></br>GAME JAM</h5>
-            <img src="images/projects/GeometryHell.gif"/>
-          </a>
-
-          <a class="item" href="projects/TacoUniverse.html">
-            <p>TACO UNIVERSE</p>
-            <h2></br></br>UNITY PROGRAMMER</h2>
-            <h5></br></br></br>GAME JAM</h5>
-            <img src="images/projects/TacoUniverse.gif"/>
-          </a>
-
-          <a class="item" href="projects/AndroDunos.html">
-            <p>ANDRO DUNOS</p>
-            <h2></br></br>MANAGER / C++ PROGRAMMER</h2>
-            <img src="images/projects/Androdunos2.gif"/>
-          </a>
-
-          <a class="item" href="projects/DiscoPub.html">
-            <p>DISCOPUB</p>
-            <h2></br></br>UNITY PROGRAMMER</h2>
-            <img src="images/projects/discopub.gif"/>
-          </a>
-
-          <a class="item" href="projects/FishingTrash.html">
-            <p>FISHING TRASH</p>
-            <h2></br></br>UNITY PROGRAMMER</h2>
-            <h5></br></br></br>GAME JAM</h5>
-            <img src="images/projects/fishingTrash.gif"/>
-          </a>
-
-          <a class="item" href="projects/FastTailsIO.html">
-            <p>FAST TAILS IO</p>
-            <h2></br></br>DESIGNER</h2>
-            <img src="images/projects/FastTailsIO.gif"/>
-          </a>
-
-          <a class="item" href="projects/ChocolatePinball.html">
-            <p>CHOCOLATE </br>PINBALL</p>
-            <h2></br></br></br></br>C++ PROGRAMMER</h2>
-            <img src="images/projects/pinball.gif"/>
-          </a>
-
-          <a class="item" href="projects/Paradoxhedron.html">
-            <p>PARADOXHEDRON</p>
-            <h2></br></br>VOXEL ARTIST</h2>
-            <h5></br></br></br>GAME JAM</h5>
-            <img src="images/projects/paradoxhedron.gif"/>
-          </a>
-
-          <a class="item" href="projects/SoulKeeper.html">
-            <p>SOUL KEEPER</p>
-            <h2></br></br>VOXEL ARTIST</h2>
-            <h5></br></br></br>GAME JAM</h5>
-            <img src="images/projects/Soulkeeper3.gif"/>
-          </a>
-
+        <!-- Category Filter Pills -->
+        <div class="filter-bar" role="tablist" aria-label="Filter projects by role">
+            <button type="button" class="filter-btn is-active" data-filter="all">All (17)</button>
+            <button type="button" class="filter-btn" data-filter="producer">Producer</button>
+            <button type="button" class="filter-btn" data-filter="programming">Programming</button>
+            <button type="button" class="filter-btn" data-filter="gamejam">Game Jam</button>
+            <button type="button" class="filter-btn" data-filter="other">Design &amp; Art</button>
         </div>
-        <script type="text/javascript">
-          const observer = new IntersectionObserver(f, {
-            threshold: [0, 0.9]
-          });
 
-          function f(entries) {
-            for (const entry of entries) {
-              if (entry.isIntersecting && entry.intersectionRatio >= 0.9) {
-                entry.target.classList.toggle("inbound", true);
-              } else {
-                entry.target.classList.toggle("inbound", false);
-              }
-            }
+        <!-- Projects Grid -->
+        <div class="waterfall" id="projectsGrid">
+            <a class="item" href="projects/DungeonTour.html" data-category="producer">
+                <img src="images/projects/DungeonTour.jpg" alt="Dungeon Tour" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Dungeon Tour</span>
+                    <span class="item-role">Producer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/TAM.html" data-category="producer">
+                <img src="images/projects/TAM.jpg" alt="The Ancient Mariner" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">The Ancient Mariner</span>
+                    <span class="item-role">Producer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/Lunarpunk.html" data-category="producer">
+                <img src="images/projects/Lunarpunk.gif" alt="Lunarpunk" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Lunarpunk</span>
+                    <span class="item-role">Producer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/TheWitcher_ABardsTale.html" data-category="producer">
+                <img src="images/projects/theWitcher2.gif" alt="The Witcher: A Bard's Tale" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">The Witcher: A Bard's Tale</span>
+                    <span class="item-role">Producer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/FinalFantasy_MysteryWorld.html" data-category="producer">
+                <img src="images/projects/ffmw_cutscene.gif" alt="Final Fantasy: Mystery World" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Final Fantasy: Mystery World</span>
+                    <span class="item-role">Producer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/WeepEngine.html" data-category="programming">
+                <img src="images/projects/weepengine.gif" alt="Weep Engine" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Weep Engine</span>
+                    <span class="item-role">C++ Programmer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/Fire_Ice.html" data-category="programming">
+                <img src="images/projects/fireice.gif" alt="Fire & Ice" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Fire &amp; Ice</span>
+                    <span class="item-role">C++ Programmer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/Indiana.html" data-category="programming">
+                <img src="images/projects/Indiana.gif" alt="Indiana" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Indiana</span>
+                    <span class="item-role">Unity Programmer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/GeometryHell.html" data-category="programming gamejam">
+                <img src="images/projects/GeometryHell.gif" alt="Geometry Hell" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Geometry Hell</span>
+                    <span class="item-role">Unity Programmer</span>
+                    <span class="item-badge">Game Jam</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/TacoUniverse.html" data-category="programming gamejam">
+                <img src="images/projects/TacoUniverse.gif" alt="Taco Universe" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Taco Universe</span>
+                    <span class="item-role">Unity Programmer</span>
+                    <span class="item-badge">Game Jam</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/AndroDunos.html" data-category="producer programming">
+                <img src="images/projects/Androdunos2.gif" alt="Andro Dunos" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Andro Dunos</span>
+                    <span class="item-role">Manager / C++ Programmer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/DiscoPub.html" data-category="programming">
+                <img src="images/projects/discopub.gif" alt="DiscoPub" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">DiscoPub</span>
+                    <span class="item-role">Unity Programmer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/FishingTrash.html" data-category="programming gamejam">
+                <img src="images/projects/fishingTrash.gif" alt="Fishing Trash" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Fishing Trash</span>
+                    <span class="item-role">Unity Programmer</span>
+                    <span class="item-badge">Game Jam</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/FastTailsIO.html" data-category="other">
+                <img src="images/projects/FastTailsIO.gif" alt="Fast Tails IO" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Fast Tails IO</span>
+                    <span class="item-role">Designer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/ChocolatePinball.html" data-category="programming">
+                <img src="images/projects/pinball.gif" alt="Chocolate Pinball" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Chocolate Pinball</span>
+                    <span class="item-role">C++ Programmer</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/Paradoxhedron.html" data-category="other gamejam">
+                <img src="images/projects/paradoxhedron.gif" alt="Paradoxhedron" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Paradoxhedron</span>
+                    <span class="item-role">Voxel Artist</span>
+                    <span class="item-badge">Game Jam</span>
+                </div>
+            </a>
+
+            <a class="item" href="projects/SoulKeeper.html" data-category="other gamejam">
+                <img src="images/projects/Soulkeeper3.gif" alt="Soul Keeper" loading="lazy">
+                <div class="item-overlay">
+                    <span class="item-title">Soul Keeper</span>
+                    <span class="item-role">Voxel Artist</span>
+                    <span class="item-badge">Game Jam</span>
+                </div>
+            </a>
+        </div>
+    </main>
+
+    <script>
+        // Reveal cards smoothly on scroll (lower threshold so tall cards always trigger)
+        const observer = new IntersectionObserver(
+            (entries) => {
+                entries.forEach((entry) => {
+                    entry.target.classList.toggle('inbound', entry.isIntersecting);
+                });
+            },
+            { threshold: 0.8 }
+        );
+
+        const items = document.querySelectorAll('.item');
+        items.forEach((item) => observer.observe(item));
+
+        // Role / category filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        filterBtns.forEach((btn) => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach((b) => b.classList.remove('is-active'));
+                btn.classList.add('is-active');
+
+                const filter = btn.dataset.filter;
+                items.forEach((item) => {
+                    const categories = item.dataset.category.split(' ');
+                    const match = filter === 'all' || categories.includes(filter);
+                    item.classList.toggle('is-hidden', !match);
+                    if (match) item.classList.add('inbound');
+                });
+            });
+        });
+    </script>
+
+    <script>
+      (function () {
+          const canvas = document.getElementById('starfield');
+          if (!canvas) return;
+          const ctx = canvas.getContext('2d');
+          const prefersReduced = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+          let width = 0;
+          let height = 0;
+          let particles = [];
+          const mouse = { x: null, y: null };
+
+          function resize() {
+              const dpr = Math.min(window.devicePixelRatio || 1, 2);
+              width = window.innerWidth;
+              height = window.innerHeight;
+              canvas.width = width * dpr;
+              canvas.height = height * dpr;
+              canvas.style.width = width + 'px';
+              canvas.style.height = height + 'px';
+              ctx.setTransform(dpr, 0, 0, dpr, 0, 0);
+
+              const count = Math.min(130, Math.floor((width * height) / 14000));
+              particles = Array.from({ length: count }, () => ({
+                  x: Math.random() * width,
+                  y: Math.random() * height,
+                  r: Math.random() * 1.7 + 0.4,
+                  vx: (Math.random() - 0.5) * 0.18,
+                  vy: (Math.random() - 0.5) * 0.18,
+                  alpha: Math.random() * 0.65 + 0.2,
+                  twinkle: Math.random() * 0.02 + 0.005,
+                  tint: Math.random() < 0.05 ? '116, 192, 228' : '255, 255, 255' // subtle orange accent stars
+              }));
           }
 
-          const itemEls = Array.from(document.querySelectorAll(".item"));
-          for (const itemEl of itemEls) observer.observe(itemEl);
+          function draw() {
+              ctx.clearRect(0, 0, width, height);
 
-          // Use plain JS for better mobile support
-          document.querySelectorAll(".item").forEach(function(item) {
-            item.addEventListener("click", function() {
-              const link = item.getAttribute("href") || item.querySelector("a")?.getAttribute("href");
-              if (link) window.location = link;
-            });
+              for (const p of particles) {
+                  if (!prefersReduced) {
+                      p.x += p.vx;
+                      p.y += p.vy;
+                      p.alpha += p.twinkle;
+                      if (p.alpha > 0.9 || p.alpha < 0.15) p.twinkle *= -1;
+
+                      if (mouse.x !== null && mouse.y !== null) {
+                          const dx = p.x - mouse.x;
+                          const dy = p.y - mouse.y;
+                          const dist = Math.hypot(dx, dy);
+                          if (dist < 110 && dist > 0) {
+                              p.x += (dx / dist) * 0.45;
+                              p.y += (dy / dist) * 0.45;
+                          }
+                      }
+
+                      if (p.x < 0) p.x = width;
+                      if (p.x > width) p.x = 0;
+                      if (p.y < 0) p.y = height;
+                      if (p.y > height) p.y = 0;
+                  }
+
+                  ctx.beginPath();
+                  ctx.arc(p.x, p.y, p.r, 0, Math.PI * 2);
+                  ctx.fillStyle = `rgba(${p.tint}, ${Math.max(0.1, Math.min(0.95, p.alpha))})`;
+                  ctx.fill();
+              }
+
+              if (!prefersReduced) {
+                  requestAnimationFrame(draw);
+              }
+          }
+
+          window.addEventListener('resize', resize, { passive: true });
+          window.addEventListener('mousemove', (e) => {
+              mouse.x = e.clientX;
+              mouse.y = e.clientY;
+          }, { passive: true });
+          window.addEventListener('mouseleave', () => {
+              mouse.x = null;
+              mouse.y = null;
           });
-        </script>
-        
-    </body>
+
+          resize();
+          draw();
+      })();
+  </script>
+</body>
+
 </html>
