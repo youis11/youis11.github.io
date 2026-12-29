@@ -52,7 +52,7 @@ function renderResumeList(nodes = []) {
 }
 
 function renderProjectCard(project) {
-  const categories = (project.categories || []).join(' ');
+  const categories = (project.category || []).join(' ');
   const image = project.thumbnail || project.images?.[0]?.src || '';
   const alt = escapeAttr(project.title);
   const title = escapeAttr(project.title);
@@ -116,8 +116,7 @@ for (const project of projects) {
     (project.paragraphs && project.paragraphs[0]) || `${project.title} — ${project.role}`
   );
 
-  const categories = (project.category || []).join(' ');
-  
+
   const html = template
     .replaceAll('{{title}}', escapeAttr(project.title))
     .replaceAll('{{headingTitle}}', escapeAttr(project.headingTitle || project.title.toUpperCase()))
@@ -127,8 +126,7 @@ for (const project of projects) {
     .replaceAll('{{metaGrid}}', metaGrid)
     .replaceAll('{{paragraphs}}', paragraphs)
     .replaceAll('{{resumeSection}}', resumeSection)
-    .replaceAll('{{actionButtons}}', actionButtons)
-    .replaceAll('{{category}}', escapeAttr(categories));
+    .replaceAll('{{actionButtons}}', actionButtons);
 
   const outFile = path.join(outDir, `${project.slug}.html`);
   fs.writeFileSync(outFile, html, 'utf8');
