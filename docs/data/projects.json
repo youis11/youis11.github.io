@@ -1,71 +1,75 @@
 [
-  {
-    "slug": "DungeonTour",
-    "title": "Dungeon Tour",
-    "headingTitle": "DUNGEON TOUR",
-    "role": "PRODUCER",
-    "meta": {
-      "genre": "Cooperative multiplayer - party game",
-      "engine": "Unreal Engine",
-      "status": "Project in development, with vertical slice available"
+{
+  "slug": "DungeonTour",
+  "title": "Dungeon Tour",
+  "headingTitle": "DUNGEON TOUR",
+  "role": "PRODUCER",
+  "category": ["producer"],
+  "thumbnail": "images/projects/DungeonTour.jpg",
+  "meta": {
+    "genre": "Cooperative multiplayer - party game",
+    "engine": "Unreal Engine",
+    "status": "Project in development, with vertical slice available"
+  },
+  "paragraphs": [
+    "Dungeon Tour is a project currently in development by Tequila Works, defined as a midcore cooperative party game for up to four players. Players must manage a horde of tourists in chaotically generated dungeon-like environments, cooperating with the rest of the team.",
+    "The visual style, narrative, and gameplay are built around dark and absurd humour, in a conceptual mix between Overcooked and Dungeon Keeper."
+  ],
+  "images": [
+    {"src": "images/projects/DungeonTour.jpg"},
+    {"src": "images/projects/TW.jpg"}
+  ],
+  "resume": [
+    {
+      "label": "From Conceptualization Phase to Production",
+      "children": [
+        "Initial project planning for Vertical Slice, team assembly, and resource allocation by myself. As partner only had time to review."
+      ]
     },
-    "paragraphs": [
-      "Dungeon Tour is a project currently in development by Tequila Works, defined as a midcore cooperative party game for up to four players. Players must manage a horde of tourists in chaotically generated dungeon-like environments, cooperating with the rest of the team.",
-      "The visual style, narrative, and gameplay are built around dark and absurd humour, in a conceptual mix between Overcooked and Dungeon Keeper."
-    ],
-    "images": [
-      { "src": "images/projects/DungeonTour.jpg" },
-      { "src": "images/projects/TW.jpg" }
-    ],
-    "resume": [
-      {
-        "label": "From Conceptualization Phase to Production",
-        "children": [
-          "Initial project planning for Vertical Slice, team assembly, and resource allocation by myself. As partner only had time to review."
-        ]
-      },
-      {
-        "label": "2 scrum teams working in parallel with 1 producer each",
-        "children": [
-          {
-            "label": "Scrum Master of 1 Scrum team focused on gameplay mechanics",
-            "children": [
-              "Designers, Programmers, Artists, Animators, Testers",
-              "In charge of sprint planning, stand-ups, retrospectives and reviews",
-              "Prepared delivery artefacts and milestone submissions"
-            ]
-          }
-        ]
-      },
-      {
-        "label": "For external communication and stakeholder management, I acted as the main point of contact when partner was on holidays.",
-        "children": [
-          "Overview of one external Playtesting sessions in Barcelona"
-        ]
-      },
-      {
-        "label": "Tool usage:",
-        "children": [
-          "Jira: Project management and issue tracking, automation for Scrum ceremonies and dashboards for production data analytics reporting",
-          "Confluence: Documentation, Note meetings and Pipeline creation",
-          "Slack: Team communication",
-          "Google Workspace: Roadmap, Scrum team definition, Milestone Feature lists"
-        ]
-      }
-    ],
-    "links": []
+    {
+      "label": "2 scrum teams working in parallel with 1 producer each",
+      "children": [
+        {
+          "label": "Scrum Master of 1 Scrum team focused on gameplay mechanics",
+          "children": [
+            "Designers, Programmers, Artists, Animators, Testers",
+            "In charge of sprint planning, stand-ups, retrospectives and reviews",
+            "Prepared delivery artefacts and milestone submissions"
+          ]
+        }
+      ]
+    },
+    {
+      "label": "For external communication and stakeholder management, I acted as the main point of contact when partner was on holidays.",
+      "children": [
+        "Overview of one external Playtesting sessions in Barcelona"
+      ]
+    },
+    {
+      "label": "Tool usage:",
+      "children": [
+        "Jira: Project management and issue tracking, automation for Scrum ceremonies and dashboards for production data analytics reporting",
+        "Confluence: Documentation, Note meetings and Pipeline creation",
+        "Slack: Team communication",
+        "Google Workspace: Roadmap, Scrum team definition, Milestone Feature lists"
+      ]
+    }
+  ],
+  "links": []
   },
   {
     "slug": "TAM",
     "title": "The Ancient Mariner",
     "headingTitle": "THE ANCIENT MARINER",
     "role": "PRODUCER",
+    "category": ["producer"],
+    "thumbnail": "images/projects/TAM.jpg",
     "paragraphs": [
       "The Ancient Mariner was a narrative action adventure with a focus on open-world exploration. Although the game was never completed, it was known that its gameplay would be driven by human emotions and underpinned by a deep systemic emotional system and an artistic style laden with symbolism. Its name, evoking the famous poem 'The Rime of the Ancient Mariner,' suggested a spiritual or thematic connection to the studio's acclaimed game, Rime, delving into themes such as loss, memory, and redemption."
     ],
     "images": [
-      { "src": "images/projects/TAM.jpg" },
-      { "src": "images/projects/TW.jpg" }
+      {"src": "images/projects/TAM.jpg"},
+      {"src": "images/projects/TW.jpg"}
     ],
     "resume": [
       "From Production onwards",
@@ -101,16 +105,18 @@
     "title": "Lunarpunk",
     "headingTitle": "LUNARPUNK",
     "role": "PRODUCER OF 40 PEOPLE",
+    "category": ["producer"],
+    "thumbnail": "images/projects/Lunarpunk.gif",
     "paragraphs": [
       "We are Walking Octopus Games, a video game studio based in Madrid responsible for developing the first Tower Attack in history: Lunarpunk. A project in which we wanted to convey all the passion and values that characterise us as a team in order to create the best possible adventure, seeking to encourage creativity and ingenuity.",
       "With this premise in mind, Lunarpunk was born, a video game that prioritises action above all else and aims to satisfy players the more they use the offensive potential we put at their disposal, while also offering them our wonderful steampunk setting that will delight all lovers of classic Tower Defence and all those close to them who have a very clear idea in mind: always... Forward!"
     ],
     "images": [
-      { "src": "images/projects/Lunarpunk.gif" },
-      { "src": "images/projects/Lunarpunk1.png" },
-      { "src": "images/projects/Lunarpunk2.jpg" },
-      { "src": "images/projects/Lunarpunk3.jpg" },
-      { "src": "images/projects/Lunarpunk4.jpg" }
+      {"src": "images/projects/Lunarpunk.gif"},
+      {"src": "images/projects/Lunarpunk1.png"},
+      {"src": "images/projects/Lunarpunk2.jpg"},
+      {"src": "images/projects/Lunarpunk3.jpg"},
+      {"src": "images/projects/Lunarpunk4.jpg"}
     ],
     "resume": [
       {
@@ -195,8 +201,8 @@
       }
     ],
     "links": [
-      { "label": "Web", "url": "https://walkingoctopusgames.wixsite.com/walking-octopus-game" },
-      { "label": "Download", "url": "https://store.steampowered.com/app/2378380/Lunarpunk/" }
+      {"label": "Web", "url": "https://walkingoctopusgames.wixsite.com/walking-octopus-game"},
+      {"label": "Download", "url": "https://store.steampowered.com/app/2378380/Lunarpunk/"}
     ]
   },
   {
@@ -204,15 +210,17 @@
     "title": "The Witcher A Bard's Tale",
     "headingTitle": "THE WITCHER A BARD'S TALE",
     "role": "PRODUCER OF 40 PEOPLE",
+    "category": ["producer"],
+    "thumbnail": "images/projects/theWitcher2.gif",
     "paragraphs": [
       "The Witcher: A Bard's Tale is a Beat 'em up and Hack and Slash cooperative adventure game. You will play the role of Geralt the Rivia and Yennefer of Vengerberg, on their quest to rescue Ciri.",
       "We are Magical Muffin, a group of 37 persons full of energy to make a game that will make us proud. This is our biggest project to date, so we are looking forward to work together on these 3 months of developing with our own engine named Alien Engine.",
       "Visit the web to see all the features explained!"
     ],
     "images": [
-      { "src": "images/projects/theWitcher1.gif" },
-      { "src": "images/projects/ClickUp.jpg" },
-      { "src": "images/projects/Scrums.JPG" }
+      {"src": "images/projects/theWitcher1.gif"},
+      {"src": "images/projects/ClickUp.jpg"},
+      {"src": "images/projects/Scrums.JPG"}
     ],
     "resume": [
       "Defining scrum masters and teams.",
@@ -230,8 +238,8 @@
       "Polls"
     ],
     "links": [
-      { "label": "Web", "url": "https://overpowered-team.github.io/TheWitcher/Perfiles/LluisMoreu.html" },
-      { "label": "Download", "url": "https://github.com/OverPowered-Team/TheWitcher/releases/tag/1.0.1" }
+      {"label": "Web", "url": "https://overpowered-team.github.io/TheWitcher/Perfiles/LluisMoreu.html"},
+      {"label": "Download", "url": "https://github.com/OverPowered-Team/TheWitcher/releases/tag/1.0.1"}
     ]
   },
   {
@@ -239,15 +247,17 @@
     "title": "Final Fantasy Mystery World",
     "headingTitle": "FINAL FANTASY MYSTERY WORLD",
     "role": "MANAGER OF 7 PEOPLE & ARTIST",
+    "category": ["producer", "other"],
+    "thumbnail": "images/projects/ffmw_cutscene.gif",
     "paragraphs": [
       "Final Fantasy Mystery World is a Roguelike game based on Final Fantasy Tactics Advance from Squarenix and inspired on microturns system of Pokemon Mystery Dungeon from Nintendo.",
       "The main plot consists in a heroes journey! Our protagonism will travel around the kingdom of Final Fantasy in order to help his friend from the claws of an evil monster.",
       "This game was made in C++ with no engine. We use Tiled and XML to design the levels and save data."
     ],
     "images": [
-      { "src": "images/projects/ffmw_cutscene.gif" },
-      { "src": "images/projects/ffmw.gif" },
-      { "src": "images/projects/Artwork.png" }
+      {"src": "images/projects/ffmw_cutscene.gif"},
+      {"src": "images/projects/ffmw.gif"},
+      {"src": "images/projects/Artwork.png"}
     ],
     "resume": [
       "Set meetups",
@@ -258,8 +268,8 @@
       "Create website from scratch"
     ],
     "links": [
-      { "label": "Web", "url": "https://polarpathgames.github.io/Final-Fantasy-Mystery-World/lluis-moreu-farran.html" },
-      { "label": "Download", "url": "https://polarpathgames.github.io/Final-Fantasy-Mystery-World/download.html" }
+      {"label": "Web", "url": "https://polarpathgames.github.io/Final-Fantasy-Mystery-World/lluis-moreu-farran.html"},
+      {"label": "Download", "url": "https://polarpathgames.github.io/Final-Fantasy-Mystery-World/download.html"}
     ]
   },
   {
@@ -267,13 +277,15 @@
     "title": "Weep Engine",
     "headingTitle": "WEEP ENGINE",
     "role": "3D OPENGL ENGINE",
+    "category": ["programming"],
+    "thumbnail": "images/projects/weepengine.gif",
     "paragraphs": [
       "3D Engine made by Jorge Gemas and Lluís Moreu for the 3D engines subject during the 3rd year of Game Design and Game Development degree at CITM. The engine was born for the 3d engines assignment and has a User Interface subsytem. On the top of everything there is the main module called App.cpp . This module manages all the other modules calling in a loop its respective Awake, PreUpdate, Update, Postupdte, Cleanup that they share through a base class Module.h . Do not forget that there is a Main.cpp that has a switch of the different states said before."
     ],
     "images": [
-      { "src": "images/projects/weepengine.gif" },
-      { "src": "images/projects/engine.jpg" },
-      { "src": "images/projects/InGameMenu.gif" }
+      {"src": "images/projects/weepengine.gif"},
+      {"src": "images/projects/engine.jpg"},
+      {"src": "images/projects/InGameMenu.gif"}
     ],
     "resume": [
       "Implementing Libraries",
@@ -288,8 +300,8 @@
       "Website"
     ],
     "links": [
-      { "label": "Web", "url": "https://weep-works.github.io/WEEP-ENGINE/lluis-moreu-farran.html" },
-      { "label": "Download", "url": "https://weep-works.github.io/WEEP-ENGINE/download.html" }
+      {"label": "Web", "url": "https://weep-works.github.io/WEEP-ENGINE/lluis-moreu-farran.html"},
+      {"label": "Download", "url": "https://weep-works.github.io/WEEP-ENGINE/download.html"}
     ]
   },
   {
@@ -297,13 +309,15 @@
     "title": "Fire & Ice",
     "headingTitle": "FIRE & ICE",
     "role": "PLATFORMER made with SDL",
+    "category": ["programming"],
+    "thumbnail": "images/projects/fireice.gif",
     "paragraphs": [
       "Fire & Ice is a jump 'n run platformer game. You will be able to play with a little unicorn being able to jump, run, change between forms, kill enemies and even die falling into the venom! Make sure to save the game in crucial situations. Fire goes with fire and ice goes with ice. Don't forget that! This project consists of develop a platform game and program it from the beggining using SDL, TILED and XML. So the whole group is going to program the game but we had to take some responsabilities that were given to each of the group."
     ],
     "images": [
-      { "src": "images/projects/fireice.gif" },
-      { "src": "images/projects/fireandice1.jpg" },
-      { "src": "images/projects/fireandice2.jpg" }
+      {"src": "images/projects/fireice.gif"},
+      {"src": "images/projects/fireandice1.jpg"},
+      {"src": "images/projects/fireandice2.jpg"}
     ],
     "resume": [
       {
@@ -334,8 +348,8 @@
       }
     ],
     "links": [
-      { "label": "Web", "url": "https://devrookies.github.io/Development/" },
-      { "label": "Download", "url": "https://github.com/DevRookies/Development/releases/tag/0.0.6.2" }
+      {"label": "Web", "url": "https://devrookies.github.io/Development/"},
+      {"label": "Download", "url": "https://github.com/DevRookies/Development/releases/tag/0.0.6.2"}
     ]
   },
   {
@@ -343,13 +357,15 @@
     "title": "Indiana",
     "headingTitle": "INDIANA",
     "role": "ONLINE UNITY GAME - PROGRAMMER",
+    "category": ["programming"],
+    "thumbnail": "images/projects/Indiana.gif",
     "paragraphs": [
       "Competitive Online FPS where 2 teams have to collect 10 coins, the first to get them and hold them during 15 seconds wins."
     ],
     "images": [
-      { "src": "images/projects/indiana_weaponswitch.gif" },
-      { "src": "images/projects/indiana_reload.gif" },
-      { "src": "images/projects/indiana_takedmg.gif" }
+      {"src": "images/projects/indiana_weaponswitch.gif"},
+      {"src": "images/projects/indiana_reload.gif"},
+      {"src": "images/projects/indiana_takedmg.gif"}
     ],
     "resume": [
       {
@@ -376,7 +392,7 @@
       }
     ],
     "links": [
-      { "label": "Download", "url": "https://github.com/optus23/INDIANA-FPS/releases" }
+      {"label": "Download", "url": "https://github.com/optus23/INDIANA-FPS/releases"}
     ]
   },
   {
@@ -384,13 +400,15 @@
     "title": "Geometry Hell",
     "headingTitle": "GEOMETRY HELL",
     "role": "GMKT GAME JAM 2020 - UNITY PROGRAMMER",
+    "category": ["programming", "gamejam"],
+    "thumbnail": "images/projects/GeometryHell.gif",
     "paragraphs": [
       "Geometry Hell is a game made in a 48 hours Game Maker Toolkit GameJam 2020 Theme: Out of Control. When you think everything is going well, your machine gun goes wild and starts shooting OUT OF CONTROL. Survive this hell while dodging bouncing bullets around 5 different rooms."
     ],
     "images": [
-      { "src": "images/projects/geometry_title.gif" },
-      { "src": "images/projects/GeometryHell.gif" },
-      { "src": "images/projects/geometry1.png" }
+      {"src": "images/projects/geometry_title.gif"},
+      {"src": "images/projects/GeometryHell.gif"},
+      {"src": "images/projects/geometry1.png"}
     ],
     "resume": [
       "Level Manager",
@@ -403,7 +421,7 @@
       "GameLoop"
     ],
     "links": [
-      { "label": "Play Now", "url": "https://itch.io/jam/gmtk-2020/rate/699315" }
+      {"label": "Play Now", "url": "https://itch.io/jam/gmtk-2020/rate/699315"}
     ]
   },
   {
@@ -411,14 +429,16 @@
     "title": "Taco Universe",
     "headingTitle": "TACO UNIVERSE",
     "role": "GDSG GAMEJAM - PROGRAMMER & PIXEL ARTIST",
+    "category": ["programming", "gamejam"],
+    "thumbnail": "images/projects/TacoUniverse.gif",
     "paragraphs": [
       "Rumors roam among the most remote taverns in the universe, it is said that in some world resides the one and only perfect taco, the perfection personified of the most tasty food of Mexican origin. Juan, a pure-bred Mexican, explores galaxies in search of that edible deity. Due to Juan's thirst for adventure, he will not stop running. There will be nothing to stop Juan from reaching his goal. He will face aliens, ancient traps and abysmal cliffs. Taco Universe is a platformer where the player needs to get food on each level and return to the spaceship, the player is always running and the only options they have are two keys that perform different abilities, to slide or jump the obstacles."
     ],
     "images": [
-      { "src": "images/projects/taco_1.gif" },
-      { "src": "images/projects/taco_2.gif" },
-      { "src": "images/projects/taco_art.gif" },
-      { "src": "images/projects/taco_art2.gif" }
+      {"src": "images/projects/taco_1.gif"},
+      {"src": "images/projects/taco_2.gif"},
+      {"src": "images/projects/taco_art.gif"},
+      {"src": "images/projects/taco_art2.gif"}
     ],
     "resume": [
       {
@@ -441,7 +461,7 @@
       }
     ],
     "links": [
-      { "label": "Play Now!", "url": "https://optus23.itch.io/tacos-universe" }
+      {"label": "Play Now!", "url": "https://optus23.itch.io/tacos-universe"}
     ]
   },
   {
@@ -449,23 +469,28 @@
     "title": "Andro Dunos",
     "headingTitle": "ANDRO DUNOS",
     "role": "MANAGER 4 PEOPLE / C++ PROGRAMMER",
+    "category": ["producer", "programming"],
+    "thumbnail": "images/projects/Androdunos2.gif",
     "paragraphs": [
       "Andro Dunos is an arcade game of the horizontal scrolling shoot 'em up genre released by Visco in 1992 for the Neo-Geo plate.",
       "The player controls a futuristic combat spaceship, with different configurations of weapons that can switch, that shoots at enemies, collects power-ups, and defeats bosses in order to advance on the game.",
       "This game was made in C++ with no engine."
     ],
     "images": [
-      { "src": "images/projects/Androdunos1.gif" },
-      { "src": "images/projects/Androdunos2.gif" },
-      { "src": "images/projects/androgameloop.jpg" },
-      { "src": "images/projects/androdeathloop.jpg" }
+      {"src": "images/projects/Androdunos1.gif"},
+      {"src": "images/projects/Androdunos2.gif"},
+      {"src": "images/projects/androgameloop.jpg"},
+      {"src": "images/projects/androdeathloop.jpg"}
     ],
     "resume": [
       "Distribute Tasks on Trello",
       {
         "label": {
           "prefix": "Write the ",
-          "link": { "label": "wiki", "url": "https://github.com/include-studio/Andro-Dunos-main/wiki" }
+          "link": {
+            "label": "wiki",
+            "url": "https://github.com/include-studio/Andro-Dunos-main/wiki"
+          }
         }
       },
       "Player animation",
@@ -478,8 +503,8 @@
       "More animations"
     ],
     "links": [
-      { "label": "Web", "url": "https://include-studio.github.io/Andro-Dunos-main/" },
-      { "label": "Download", "url": "https://github.com/include-studio/Andro-Dunos-main/releases/tag/1.0" }
+      {"label": "Web", "url": "https://include-studio.github.io/Andro-Dunos-main/"},
+      {"label": "Download", "url": "https://github.com/include-studio/Andro-Dunos-main/releases/tag/1.0"}
     ]
   },
   {
@@ -487,13 +512,15 @@
     "title": "DiscoPub",
     "headingTitle": "DISCOPUB",
     "role": "AI UNITY PROGRAMMER",
+    "category": ["programming"],
+    "thumbnail": "images/projects/discopub.gif",
     "paragraphs": [
       "DiscoPub is a Resource Manager game where you are running a mix of a discotheque and a pub. The clients are going to come to your local and your goal is to keep them happy, serving them drinks and cheering your customers on the dance floor, so they can have the best day of their life! The player will have the option to upgrade different zones or the whole DiscoPub, bit by bit, the local will take shape and more clients will come so the final objective will be accomplished."
     ],
     "images": [
-      { "src": "images/projects/discopub.gif" },
-      { "src": "images/projects/discopub3.jpg" },
-      { "src": "images/projects/discopub2.jpg" }
+      {"src": "images/projects/discopub.gif"},
+      {"src": "images/projects/discopub3.jpg"},
+      {"src": "images/projects/discopub2.jpg"}
     ],
     "resume": [
       "Kinematic & Steering Behaviours",
@@ -508,8 +535,8 @@
       "Balancing"
     ],
     "links": [
-      { "label": "Web", "url": "https://youis11.github.io/DiscoPub/lluis-moreu-farran.html" },
-      { "label": "Download", "url": "https://youis11.github.io/DiscoPub/download.html" }
+      {"label": "Web", "url": "https://youis11.github.io/DiscoPub/lluis-moreu-farran.html"},
+      {"label": "Download", "url": "https://youis11.github.io/DiscoPub/download.html"}
     ]
   },
   {
@@ -517,20 +544,22 @@
     "title": "Fishing Trash",
     "headingTitle": "FISHING TRASH",
     "role": "CITM GAMEJAM - UNITY PROGRAMMER",
+    "category": ["programming", "gamejam"],
+    "thumbnail": "images/projects/fishingTrash.gif",
     "paragraphs": [
       "Fishing Trash is my first game made in a 30 hours GameJam in CITM-Terrassa Summer GameJam Theme: Sea bottom and pollution. WaterAwards: Finalist of Design. You're a fish that has to save the world from pollution by starting the garbage from the sea, dodging jellyfish and hungry sharks."
     ],
     "images": [
-      { "src": "images/projects/FishingTrash1.gif" },
-      { "src": "images/projects/fishingTrash.gif" },
-      { "src": "images/projects/creditsfishing.gif" }
+      {"src": "images/projects/FishingTrash1.gif"},
+      {"src": "images/projects/fishingTrash.gif"},
+      {"src": "images/projects/creditsfishing.gif"}
     ],
     "resume": [
       "Main Menu",
       "InGame Menu"
     ],
     "links": [
-      { "label": "Download", "url": "https://github.com/jamuglysoft/Fishing-Trash" }
+      {"label": "Download", "url": "https://github.com/jamuglysoft/Fishing-Trash"}
     ]
   },
   {
@@ -538,12 +567,14 @@
     "title": "Fast Tails IO",
     "headingTitle": "FAST TAILS IO",
     "role": "CAR SHOOTER DESIGNER",
+    "category": ["other"],
+    "thumbnail": "images/projects/FastTailsIO.gif",
     "paragraphs": [
       "The game is a 1vs1 driving arcade game where each player controls a car that shoots bullets. The player that survives wins. There are limited bullets, when you run out of them make sure to grab an sphere full of bullets. The game was made implementing Bullet in a OPENGL project."
     ],
     "images": [
-      { "src": "images/projects/FastTailsIO.gif" },
-      { "src": "images/projects/fasttailsio1.gif" }
+      {"src": "images/projects/FastTailsIO.gif"},
+      {"src": "images/projects/fasttailsio1.gif"}
     ],
     "resume": [
       "Design the idea",
@@ -553,7 +584,7 @@
       "Adding music & sfx"
     ],
     "links": [
-      { "label": "Download", "url": "https://github.com/PowerHunters/RacingGame3D/releases/tag/1.1" }
+      {"label": "Download", "url": "https://github.com/PowerHunters/RacingGame3D/releases/tag/1.1"}
     ]
   },
   {
@@ -561,11 +592,13 @@
     "title": "Chocolate Pinball",
     "headingTitle": "CHOCOLATE PINBALL",
     "role": "C++ PROGRAMMER",
+    "category": ["programming"],
+    "thumbnail": "images/projects/pinball.gif",
     "paragraphs": [
       "This is a recreation of a Pinball that allowed us to learn the Box2D library."
     ],
     "images": [
-      { "src": "images/projects/pinball.gif" }
+      {"src": "images/projects/pinball.gif"}
     ],
     "resume": [
       "Create the Scene, add the different types of box2d objects and its logic",
@@ -576,7 +609,7 @@
       "Add music/sfx"
     ],
     "links": [
-      { "label": "Download", "url": "https://github.com/PowerHunters/Physics4Pinball/releases/tag/1.1" }
+      {"label": "Download", "url": "https://github.com/PowerHunters/Physics4Pinball/releases/tag/1.1"}
     ]
   },
   {
@@ -584,13 +617,15 @@
     "title": "Paradoxhedron",
     "headingTitle": "PARADOXHEDRON",
     "role": "CITM GAMEJAM - VOXEL ARTIST",
+    "category": ["other", "gamejam"],
+    "thumbnail": "images/projects/paradoxhedron.gif",
     "paragraphs": [
       "Paradoxhedron is a local coop game made in a 30 hours GameJam in CITM-Terrassa Summer GameJam Theme: Robots, Paradox. WaterAwards: Finalist of Jam. Everyone have a diferent view of the geometry, one will see spheres and the other one cubes. Change the view with a lever to solve the puzzle."
     ],
     "images": [
-      { "src": "images/projects/paradoxhedron.gif" },
-      { "src": "images/projects/paradoxedhron.jpg" },
-      { "src": "images/projects/paradox_art.png" }
+      {"src": "images/projects/paradoxhedron.gif"},
+      {"src": "images/projects/paradoxedhron.jpg"},
+      {"src": "images/projects/paradox_art.png"}
     ],
     "resume": [
       {
@@ -618,7 +653,7 @@
       "Winning Scene"
     ],
     "links": [
-      { "label": "Download", "url": "https://github.com/ULTRASOFT-GAMEJAM/Paradoxedhron" }
+      {"label": "Download", "url": "https://github.com/ULTRASOFT-GAMEJAM/Paradoxedhron"}
     ]
   },
   {
@@ -626,13 +661,15 @@
     "title": "Soul Keeper",
     "headingTitle": "SOUL KEEPER",
     "role": "MINIJAM 57 - VOXEL ARTIST",
+    "category": ["other", "gamejam"],
+    "thumbnail": "images/projects/Soulkeeper3.gif",
     "paragraphs": [
       "Soul Keeper is a singelplayer action game made in 72h from Mini Jam 57, Itch.io where you are the DEATH, and need to kill and reap souls to keep your lantern alive. Your main goal is descend by the elevator to the hell, reapping as much as possible souls from the creatures that will appear you every floor."
     ],
     "images": [
-      { "src": "images/projects/Soulkeeper3.gif" },
-      { "src": "images/projects/SoulKeeper2.gif" },
-      { "src": "images/projects/soul_Art.png" }
+      {"src": "images/projects/Soulkeeper3.gif"},
+      {"src": "images/projects/SoulKeeper2.gif"},
+      {"src": "images/projects/soul_Art.png"}
     ],
     "resume": [
       "Asset List",
@@ -652,7 +689,7 @@
       }
     ],
     "links": [
-      { "label": "Play Now", "url": "https://itch.io/jam/mini-jam-57-underground/rate/683727" }
+      {"label": "Play Now", "url": "https://itch.io/jam/mini-jam-57-underground/rate/683727"}
     ]
   }
 ]

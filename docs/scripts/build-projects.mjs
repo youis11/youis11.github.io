@@ -51,6 +51,30 @@ function renderResumeList(nodes = []) {
   return `<ul>\n  ${items.join('\n  ')}\n</ul>`;
 }
 
+function renderProjectCard(project) {
+  const categories = (project.categories || []).join(' ');
+  const image = project.thumbnail || project.images?.[0]?.src || '';
+  const alt = escapeAttr(project.title);
+  const title = escapeAttr(project.title);
+  const role = escapeAttr(project.role);
+  const slug = escapeAttr(project.slug);
+
+  const badge = categories.includes('gamejam')
+    ? '<span class="item-badge">Game Jam</span>'
+    : '';
+
+  return `
+    <a class="item" href="projects/${slug}.html"
+       data-category="${escapeAttr(categories)}">
+      <img src="${escapeAttr(image)}" alt="${alt}" loading="lazy">
+      <div class="item-overlay">
+        <span class="item-title">${title}</span>
+        <span class="item-role">${role}</span>
+        ${badge}
+      </div>
+    </a>`;
+}
+
 for (const project of projects) {
   const slides = (project.images || [])
     .map((img, idx) => {
@@ -106,5 +130,24 @@ for (const project of projects) {
   const outFile = path.join(outDir, `${project.slug}.html`);
   fs.writeFileSync(outFile, html, 'utf8');
 }
+
+const galleryTemplatePath = path.join(root, 'templates', 'projects.html');
+const galleryTemplate = fs.readFileSync(galleryTemplatePath, 'utf8');
+
+const projectCards = projects
+  .map(renderProjectCard)
+  .join('\n');
+
+const galleryHtml = galleryTemplate
+  .replaceAll('{{projectCards}}', projectCards)
+  .replaceAll('{{projectCount}}', String(projects.length));
+
+fs.writeFileSync(
+  path.join(root, 'projects.html'),
+  galleryHtml,
+  'utf8'
+);
+
+console.log('Generated projects.html');
 
 console.log(`Generated ${projects.length} project pages in ${outDir}`);
