@@ -63,23 +63,34 @@
             },
             { threshold: 0.8 }
         );
-
+        
+        // Role / category filtering
+        const filterBtns = document.querySelectorAll('.filter-btn');
         const items = document.querySelectorAll('.item');
         items.forEach((item) => observer.observe(item));
 
-        // Role / category filtering
-        const filterBtns = document.querySelectorAll('.filter-btn');
         filterBtns.forEach((btn) => {
             btn.addEventListener('click', () => {
+
                 filterBtns.forEach((b) => b.classList.remove('is-active'));
                 btn.classList.add('is-active');
 
                 const filter = btn.dataset.filter;
+
                 items.forEach((item) => {
-                    const categories = item.dataset.category.split(' ');
-                    const match = filter === 'all' || categories.includes(filter);
+                    const categories = (item.dataset.category || '')
+                        .split(/\s+/)
+                        .filter(Boolean);
+
+                    const match =
+                        filter === 'all' ||
+                        categories.includes(filter);
+
                     item.classList.toggle('is-hidden', !match);
-                    if (match) item.classList.add('inbound');
+
+                    if (match) {
+                        item.classList.add('inbound');
+                    }
                 });
             });
         });
